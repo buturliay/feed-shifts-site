@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Feed Shift: References</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="slide refs" style="min-height:auto">
+      <div class="wrap">
+        <p><a href="index.html">← Back to The Feed Shift</a></p>
+        <h1 style="font-size:clamp(2rem,5vw,3rem)">References</h1>
+        <p class="muted">APA 7th edition. Feed cards on the site are made-up examples that paraphrase the tone of content described in these sources. No real posts are shown.</p>
+        <ol class="ref-list" id="refList"></ol>
+        <footer class="foot">Yuliya Buturlia · ENGW 3315 · Project 4: Public Writing</footer>
+      </div>
+    </section>
+  </main>
+  <script src="content/content.js"></script>
+  <script>
+    (function () {
+      var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+      document.getElementById("refList").innerHTML = window.FEED_SHIFT.references.map(function (r) {
+        return '<li id="' + r.id + '">' + r.html + ' <a href="' + r.url + '" target="_blank" rel="noopener">' + esc(r.url) + '</a></li>';
+      }).join("");
+      if (location.hash) {
+        var t = document.getElementById(location.hash.slice(1));
+        if (t) t.scrollIntoView();
+      }
+    })();
+  </script>
+</body>
+</html>
