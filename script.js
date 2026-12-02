@@ -57,7 +57,6 @@
         items.push(`<li class="fcard harm">
           <span class="ic" aria-hidden="true">${c.icon}</span>
           <span class="t">${esc(c.title)}<span class="tg">${esc(c.tag)} · you didn't pick this</span></span>
-          <button class="veil" type="button" aria-label="Content note: ${esc(c.tag)}. Tap to read the description.">Content note: ${esc(c.tag)} · tap to read</button>
         </li>`);
       } else {
         const c = p.safe[(si++ + stage) % p.safe.length];
@@ -71,11 +70,6 @@
 
     $$(".step-clock").forEach((el) => { el.textContent = el.dataset[path]; });
   }
-
-  $("#cards").addEventListener("click", (e) => {
-    const card = e.target.closest(".fcard.harm");
-    if (card) card.classList.toggle("revealed");
-  });
 
   $$(".tab").forEach((t) => t.addEventListener("click", () => {
     path = t.dataset.path;

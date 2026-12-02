@@ -133,11 +133,7 @@ body[data-path="boy"] [data-for="boy"], body[data-path="down"] [data-for="down"]
 .fcard .ic { width: 44px; height: 44px; display: grid; place-items: center; font-size: 1.4rem; background: #2a2a2a; border-radius: 10px; }
 .fcard .t { font-size: .85rem; line-height: 1.3; }
 .fcard .tg { font-size: .68rem; color: #8c8c8c; display: block; margin-top: 2px; }
-.fcard.harm { border-left-color: #f28c4b; cursor: pointer; }
-.fcard.harm .ic, .fcard.harm .t { filter: blur(5px); transition: filter .2s; }
-.fcard.harm.revealed .ic, .fcard.harm.revealed .t { filter: none; }
-.fcard.harm .veil { position: absolute; inset: 0; display: grid; place-items: center; font-size: .72rem; font-weight: 600; color: #f6c7a8; background: rgba(28, 28, 28, .35); border-radius: 12px; border: 0; cursor: pointer; font-family: inherit; }
-.fcard.harm.revealed .veil { display: none; }
+.fcard.harm { border-left-color: #f28c4b; }
 @keyframes slideIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 
 /* ===== Chart ===== */
