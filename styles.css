@@ -83,7 +83,6 @@ strong { font-weight: 700; }
 .dots a span { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); white-space: nowrap; background: var(--ink); color: var(--bg); font-size: .75rem; padding: 2px 8px; border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity .15s; }
 .dots a:hover span, .dots a:focus-visible span { opacity: 1; }
 .side-link { writing-mode: vertical-rl; transform: rotate(180deg); font-size: .78rem; font-weight: 600; background: var(--surface); border: 1px solid var(--line); padding: 10px 5px; border-radius: 8px; text-decoration: none; }
-.help-pill { position: fixed; left: 14px; bottom: 14px; z-index: 20; background: var(--surface); border: 1px solid var(--line); color: var(--ink-2); font-size: .8rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; text-decoration: none; box-shadow: var(--shadow); }
 
 /* ===== Hero ===== */
 .hero .wrap { max-width: 760px; }
@@ -146,10 +145,6 @@ body[data-path="boy"] [data-for="boy"], body[data-path="down"] [data-for="down"]
 .bar-fill { height: 18px; width: 0; background: var(--bar); border-radius: 0 4px 4px 0; transition: width 1s cubic-bezier(.2,.7,.2,1); }
 .bar-row:hover .bar-fill { filter: brightness(1.15); }
 .bar-val { font-weight: 700; font-size: .95rem; color: var(--ink); white-space: nowrap; }
-.table-view { margin-top: 16px; font-size: .9rem; }
-.table-view summary { cursor: pointer; color: var(--accent); }
-.table-view table { border-collapse: collapse; margin-top: 8px; }
-.table-view td, .table-view th { border-bottom: 1px solid var(--line); padding: 4px 12px 4px 0; text-align: left; }
 .tooltip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); font-size: .82rem; padding: 6px 10px; border-radius: 8px; max-width: 240px; z-index: 3; }
 .callout { background: var(--accent-soft); border-radius: var(--radius); padding: 22px 24px; }
 
@@ -198,10 +193,6 @@ body[data-path="boy"] [data-for="boy"], body[data-path="down"] [data-for="down"]
 .card-plain.accent { border-top: 4px solid var(--accent); }
 .checklist { padding-left: 1.2em; margin: 0 0 1em; }
 .checklist li { margin-bottom: .6em; }
-.cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
-.help { margin-top: 28px; background: var(--safe-soft); border-radius: var(--radius); padding: 18px 22px; }
-.help h3 { font-size: 1.05rem; }
-.help p { margin: 0; }
 
 /* ===== References ===== */
 .ref-list { padding-left: 0; list-style: none; }

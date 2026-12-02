@@ -98,7 +98,6 @@
       <span class="bar-label">${esc(d.label)}</span>
       <span class="bar-track"><span class="bar-fill" data-w="${d.value}"></span><span class="bar-val">${d.value}%</span></span>
     </div>`).join("");
-  $("#awarenessTable tbody").innerHTML = C.awareness.map((d) => `<tr><td>${esc(d.label)}</td><td>${d.value}</td></tr>`).join("");
 
   const fig = $("#awarenessChart");
   function showTip(row, x, y) {
@@ -184,19 +183,6 @@
   renderSettings(false);
 
   onceVisible($("#count128"), () => countUp($("#count128"), 128, 1400));
-
-  /* ---------- Share ---------- */
-  $("#shareBtn").addEventListener("click", async () => {
-    const msg = $("#shareMsg");
-    const data = { title: "The Feed Shift", text: "How fast a teen's feed shifts toward harmful content, and what has to change.", url: location.href.split("#")[0] };
-    try {
-      if (navigator.share) { await navigator.share(data); return; }
-      await navigator.clipboard.writeText(data.url);
-      msg.textContent = "Link copied.";
-    } catch (_) {
-      msg.textContent = "Copy this link: " + data.url;
-    }
-  });
 
   /* ---------- References ---------- */
   $("#refList").innerHTML = C.references.map((r) =>
