@@ -130,7 +130,7 @@
   });
   const cut = document.createElement("li");
   cut.className = "rank-cut";
-  cut.textContent = "Below here, most people stop scrolling";
+  cut.textContent = "Lower in the feed";
 
   function rank(by, animate) {
     const before = new Map();
